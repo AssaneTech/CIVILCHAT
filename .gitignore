@@ -1,0 +1,11 @@
+# Ignore node modules from backend
+backend/node_modules
+  
+# Ignore node modules from frontend
+frontend/node_modules
+
+# Ignore environment variables from backend
+backend/.env  
+
+# Ignore environment variables from frontend
+frontend/.env
